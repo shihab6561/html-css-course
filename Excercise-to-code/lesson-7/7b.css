@@ -1,0 +1,7 @@
+.cat-picture {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  /* ছবিকে এমনভাবে container-এর ভেতর বসানো যাতে container পুরোটা ঢেকে যায়, কিন্তু ছবি বিকৃত না হয়। */
+  object-position: center;
+}

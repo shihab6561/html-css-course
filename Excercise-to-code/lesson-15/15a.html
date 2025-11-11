@@ -1,0 +1,42 @@
+<html>
+  <head>
+    <style>
+      body {
+        height: 3000px;
+      }
+
+      .close-button {
+        background-color: black;
+        color: white;
+        position: absolute;
+        /*  position: absolute; মানে হলো —
+"এই element-এর অবস্থান তার নিকটতম positioned parent-এর তুলনায় নির্ধারিত হবে"
+(আর parent না থাকলে, পুরো page বা body-এর তুলনায় স্থির হয়)
+
+
+Property	কাজ
+static	   default, সরানো যায় না
+✅ relative	নিজের জায়গা থেকে সরানো যায়
+absolute	parent-এর উপর নির্ভর করে নির্দিষ্টভাবে বসে
+fixed	স্ক্রল করলেও একই জায়গায় থাকে
+sticky	স্ক্রল করলে এক পর্যায়ে আটকে যায়
+
+*/
+
+        top: 15px;
+        right: 15px;
+        font-family: Arial;
+        font-size: 20px;
+        width: 45px;
+        height: 45px;
+        border-radius: 25px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="close-button">X</div>
+  </body>
+</html>

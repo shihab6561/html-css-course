@@ -1,0 +1,144 @@
+.thumbnail {
+  width: 100%;
+}
+
+.video-title {
+  margin-top: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  margin-bottom: 10px;
+}
+
+.video-info-grid {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+}
+
+.profile-picture {
+  width: 36px;
+  border-radius: 50px;
+}
+
+.thumbnail-row {
+  margin-bottom: 8px;
+  position: relative;
+}
+
+.video-author,
+.video-stats {
+  font-size: 12px;
+  color: rgb(96, 96, 96);
+}
+
+.video-author {
+  margin-bottom: 4px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 16px;
+  row-gap: 40px;
+}
+
+@media (max-width: 750px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* স্ক্রিন ব্রেকপয়েন্ট উদাহরণ (responsive):
+Device Type	Screen Width	Media Query
+মোবাইল	0px – 750px	max-width: 750px
+ট্যাবলেট/মাঝারি স্ক্রিন	751px – 999px	min-width: 751px and max-width: 999px
+ডেস্কটপ	1000px এবং তার বেশি	min-width: 1000px
+
+ */
+
+@media (min-width: 751px) and (max-width: 999px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media (min-width: 1000px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
+.video-time {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px;
+  /* padding: 20px;সবদিকে (top, right, bottom, left) ২০px padding।
+  padding: 10px 20px; top & bottom: 10px,left & right: 20px
+  padding: 10px 20px 30px; top: 10px, left & right: 20px. bottom: 30px
+  padding: 10px 15px 20px 25px; top: 10px, right: 15px, bottom: 20px,
+ left: 25px*/
+  border-radius: 2px;
+  background-color: black;
+  color: white;
+  position: absolute;
+  bottom: 8px;
+  right: 5px;
+}
+
+/* 🔹 Parent element-এ কোনো style থাকলে, child element সেই style “বংশানুক্রমে” (inherit করে) পেয়ে যায় — কিছু নির্দিষ্ট CSS property-র ক্ষেত্রে।
+
+<div class="parent">
+  <p>This is a paragraph inside a parent.</p>
+</div>
+
+.parent {
+  color: blue;
+  font-family: Arial;
+}
+
+
+ কোন কোন CSS Property inherit হয়?
+✅ Inheritable Properties (common):
+color
+
+font-family
+
+font-size
+
+font-style
+
+font-weight
+
+line-height
+
+letter-spacing
+
+visibility
+
+text-align
+
+word-spacing
+
+
+ কোনগুলো Inherit হয় না?
+margin, padding
+
+border, width, height
+
+background, display
+
+position, z-index*/
+
+
+/*  
+
+Semantic Element	উদ্দেশ্য
+<header>	পেজ বা সেকশনের হেডার (শিরোনাম অংশ)
+<main>	পেজের প্রধান বিষয়বস্তু
+<footer>	পেজের নিচের অংশ
+<aside>	পাশে থাকা ইনফো (sidebar)
+<nav>	মেনু বা ন্যাভিগেশন লিঙ্ক
+<article>	স্বাধীন কনটেন্ট ব্লক
+<section>	কনটেন্টের নির্দিষ্ট অংশ
+
+*/
